@@ -42,3 +42,8 @@ main {
     color:#7a0000;
 
 }
+/* estilos de carousel */
+.img-banner{
+    height: 80vh;
+    object-fit: cover;
+}
