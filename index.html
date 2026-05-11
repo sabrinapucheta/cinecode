@@ -86,7 +86,9 @@
               </p>
               <div>
                 <button class="btn btn-outline-light btn-velvet m-3">RESERVAR BUTACAS</button>
-              <button class="btn btn-outline-light"><i class="bi bi-play-fill"></i> VER TRAILER</button>
+              <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalTrailer">
+                <i class="bi bi-play-fill"></i> VER TRAILER
+              </button>
               </div>
             </div>
           </div>
@@ -147,6 +149,24 @@
           <span class="visually-hidden">Next</span>
         </button>
       </section>
+      <!-- modal trailer -->
+       <div class="modal fade" id="modalTrailer" tabindex="-1" aria-labelledby="modalTrailerLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title fs-5" id="modalTrailerLabel">Modal title</h3>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
     </main>
     <footer class="bg-dark-subtle py-5">
       <div class="container">
