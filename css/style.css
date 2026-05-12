@@ -60,3 +60,16 @@ main {
     background: var(--velvet-gradient) ;
     border:none;
 }
+.font-precios{
+    background: var(--gold-color);
+    background-clip: text;   
+  -webkit-text-fill-color: transparent;
+  font-size: 1.5rem;
+}
+.descripcion-candy{
+    font-size: 0.8rem;
+}
+.loquiero-btn{
+    background: var(--velvet-gradient);
+    border:none;
+}
