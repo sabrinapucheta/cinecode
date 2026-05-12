@@ -37,6 +37,12 @@ main {
   -webkit-text-fill-color: transparent; 
     
 }
+.cartelera-title{
+    background: var(--accent-color);
+    background-clip: text;   
+  -webkit-text-fill-color: transparent; 
+    
+}
 
 .iconos{
     color:#7a0000;
